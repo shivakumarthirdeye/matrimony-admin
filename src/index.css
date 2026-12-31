@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+/*
+ * Phones only (below Tailwind's sm breakpoint): Tailwind sizes text, spacing
+ * and control heights in rem, so a smaller root size makes the whole panel
+ * about 12% more compact on a phone. Desktop and tablet keep the 16px default.
+ */
+@media (max-width: 639.98px) {
+  html {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,104 @@
+/* Page container spacing */
+.container {
+  padding: 24px;
+}
+
+/* Table wrapper */
+.tableContainer {
+  margin-top: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Profile cell (avatar + name) */
+.profileCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profileIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.profileName {
+  font-weight: 500;
+  color: #111827;
+}
+
+/* Completion cell */
+.completionCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progressBar {
+  width: 120px;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #f83518, #f33820);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.completionPercent {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Missing fields */
+.missingFieldsCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ef4444;
+  font-size: 13px;
+}
+
+.warningIcon {
+  font-size: 14px;
+}
+
+/* Button */
+.viewDetailsBtn {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.viewDetailsBtn:hover {
+  background: #e0e7ff;
+}
+
+/* Error */
+.errorMessage {
+  background: #fef2f2;
+  color: #b91c1c;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
