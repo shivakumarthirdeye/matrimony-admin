@@ -14,7 +14,9 @@ import ResetPortalPasswordModal from "../components/ResetPortalPasswordModal";
 const PASSWORD_RESET_ROLES = new Set(["RELATIONSHIP_MANAGER", "SALES_CONSULTANT", "BUSINESS_ASSOCIATE"]);
 
 const apiOrigin = (() => {
-  const apiUrl = import.meta.env.VITE_API_URL || "";
+  const apiUrl =
+    import.meta.env.VITE_API_URL ||
+    (import.meta.env.PROD ? "https://api.shubhakalyana.com/api/v1" : "");
   return apiUrl.replace(/\/api\/v1\/?$/, "").replace(/\/$/, "");
 })();
 

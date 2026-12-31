@@ -49,7 +49,9 @@ import { deleteUser, getUserById } from "../userDirectryService";
 ========================================================= */
 
 const apiOrigin = (() => {
-  const apiUrl = import.meta.env.VITE_API_URL || "";
+  const apiUrl =
+    import.meta.env.VITE_API_URL ||
+    (import.meta.env.PROD ? "https://api.shubhakalyana.com/api/v1" : "");
 
   return apiUrl
     .replace(/\/api\/v1\/?$/, "")
